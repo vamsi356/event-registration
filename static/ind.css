@@ -1,0 +1,81 @@
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+            margin: 0;
+        }
+        .portal-heading {
+            font-size: 2.2rem;
+            font-weight: bold;
+            color: #1976d2;
+            margin-bottom: 32px;
+            letter-spacing: 1px;
+            text-shadow: 0 2px 8px rgba(25, 118, 210, 0.08);
+        }
+        .auth-container {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 6px 32px rgba(25,118,210,0.10);
+            display: flex;
+            width: 420px;
+            overflow: hidden;
+        }
+        .login-section, .register-section {
+            flex: 1;
+            padding: 32px 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .login-section {
+            border-right: 1px solid #e3eafc;
+        }
+        .login-section h2 {
+            margin-bottom: 16px;
+            font-size: 1.3rem;
+            color: #1976d2;
+        }
+        .login-section input {
+            width: 100%;
+            padding: 9px;
+            margin-bottom: 14px;
+            border: 1px solid #b6c6e3;
+            border-radius: 5px;
+            background: #f7fafd;
+        }
+        .login-section button {
+            width: 100%;
+            padding: 11px;
+            background: linear-gradient(90deg, #1976d2 60%, #64b5f6 100%);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .login-section button:hover {
+            background: linear-gradient(90deg, #1565c0 60%, #42a5f5 100%);
+        }
+        .register-section p {
+            margin-bottom: 18px;
+            color: #555;
+            text-align: center;
+        }
+        .register-section button {
+            padding: 11px 28px;
+            background: linear-gradient(90deg, #43a047 60%, #81c784 100%);
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .register-section button:hover {
+            background: linear-gradient(90deg, #388e3c 60%, #66bb6a 100%);
+        }

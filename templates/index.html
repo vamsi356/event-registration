@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events Registration system</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='ind.css') }}"/>
+</head>
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <ul class=flashes style="margin-top: 20px;">
+    {% for message in messages %}
+      <li>{{ message }}</li>
+    {% endfor %}
+    </ul>
+  {% endif %}
+{% endwith %}
+<body>
+    <div class="portal-heading">Event Registration Portal</div>
+    <div class="auth-container">
+        <div class="login-section">
+            <h2>Login</h2>
+            <form method="post" href="{{url_for('login',users=users)}}">
+                <input type="email" name="email" placeholder="Useremail" required>
+                <input type="password" name="pass" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+        </div>
+        <div class="register-section">
+            <p>Don't have an account?</p>
+            <form action="/register">
+                <button type="submit">Register</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List of Participants</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f6f8fa;
+            margin: 0;
+            padding: 40px 0;
+        }
+        .container {
+            display: flex;
+            gap: 32px;
+            justify-content: center;
+            align-items: flex-start;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .event-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            padding: 24px 32px;
+            min-width: 250px;
+            transition: box-shadow 0.2s;
+        }
+        .event-card:hover {
+            box-shadow: 0 4px 16px rgba(0,0,0,0.13);
+        }
+        .event-card h3 {
+            margin-top: 0;
+            color: #2563eb;
+            font-size: 1.25rem;
+            letter-spacing: 0.5px;
+        }
+        .event-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .event-card li {
+            background: #f1f5f9;
+            margin-bottom: 8px;
+            padding: 8px 12px;
+            border-radius: 6px;
+            color: #374151;
+            font-size: 1rem;
+            word-break: break-all;
+        }
+        .event-card li:last-child {
+            margin-bottom: 0;
+        }
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="event-card">
+        <h3>Event 1 Participants</h3>
+        <ul>
+            {% for email in emails_with_card1 %}
+                <li>{{ email }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    <div class="event-card">
+        <h3>Event 2 Participants</h3>
+        <ul>
+            {% for email in emails_with_card2 %}
+                <li>{{ email }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    <div class="event-card">
+        <h3>Event 3 Participants</h3>
+        <ul>
+            {% for email in emails_with_card3 %}
+                <li>{{ email }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    <div class="event-card">
+        <h3>Event 4 Participants</h3>
+        <ul>
+            {% for email in emails_with_card4 %}
+                <li>{{ email }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+    </div>
+    </div>
+    <div style="text-align:center; margin-top:32px;">
+        <form action="javascript:window.location=document.referrer;">
+            <button type="submit" style="padding:10px 24px; font-size:1rem; border:none; border-radius:6px; background:#2563eb; color:#fff; cursor:pointer; transition:background 0.2s;">
+                &larr; Back
+            </button>
+        </form>
+    </div>
+    </body>
+    </html>
